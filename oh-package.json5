@@ -1,0 +1,31 @@
+{
+  "name": "@mingee/utils",
+  "version": "1.0.0",
+  "description": "是一个轻量级通用工具库，专为 HarmonyOS 应用开发设计。该包提供了日志管理、字符串处理、日期转换、数学计算等常用功能，帮助开发者提升开发效率，统一项目基础能力。当前版本包含以下核心工具类",
+  "main": "Index.ets",
+  "author": "fyl",
+  "license": "Apache-2.0",
+  "keywords": [
+    "harmonyos",
+    "utility",
+    "logger"
+  ],
+  "repository": "https://github.com/dfysa/hmutils_simple.git",
+  "homepage": "https://github.com/dfysa/hmutils_simple",
+  "bugs": {
+    "url": "https://github.com/dfysa/hmutils_simple/issues",
+    "email": "846241197@qq.com"
+  },
+  "engines": {
+    "harmonyos": ">=5.0.0"
+  },
+  "dependencies": {},
+  "devDependencies": {},
+  "files": [
+    "Index.ets",
+    "src/**/*",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ]
+}
